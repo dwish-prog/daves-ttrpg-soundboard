@@ -7,6 +7,7 @@
     padding: 2.27rem 1.16rem;
     background-color: #310000;
     border: 0.1rem solid black;
+    border-radius: 2rem;
 }
 
 .Playlist input {

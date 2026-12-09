@@ -6,7 +6,7 @@ function Soundboard() {
     return (
         <div className="Soundboard">
             <input defaultValue={'New Soundboard'} />
-            <TrackList />
+            {/* <TrackList /> */}
             <button>Save [WIP]</button>
         </div>
     );

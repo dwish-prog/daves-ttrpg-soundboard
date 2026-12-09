@@ -1,12 +1,15 @@
 import React from 'react';
 import './Track.css';
 
-function Track() {
+function Track(props) {
     return (
         <div className="Track">
             <div className="Track-information">
-                <h3>Test Track</h3>
-                <p>An artist | An album</p>
+                <h3>{props.track.name}</h3>
+                <p>
+                    Author: {props.track.username} | Duration:{' '}
+                    {props.track.duration} | Category: {props.track.category}
+                </p>
             </div>
             <audio></audio>
         </div>
