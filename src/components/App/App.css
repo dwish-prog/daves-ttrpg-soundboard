@@ -1,0 +1,72 @@
+body,
+html,
+#root {
+    height: 100%;
+    box-sizing: border-box;
+    background-color: rgb(17, 0, 0);
+}
+
+html {
+    font-size: 18px;
+}
+
+header {
+    padding: 0.77rem 0;
+    background-color: #310000;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.88rem;
+    color: #adada9;
+}
+
+header p {
+    font-size: 1rem;
+}
+
+header a {
+    color: #c0c0c0;
+}
+
+header a:hover {
+    color: rgba(108, 65, 233, 0.7);
+}
+
+.App {
+    padding: 0 17% 10% 17%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 500;
+    color: #fff;
+}
+
+.Search {
+    margin: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #3f3d3dbb;
+    width: 100%;
+    padding: 2rem;
+}
+
+.Results {
+    margin: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #3f3d3dbb;
+    width: 100%;
+    padding: 2rem;
+}
+@media only screen and (max-width: 1020px) {
+    .App-playlist {
+        align-items: center;
+        flex-direction: column;
+    }
+}
