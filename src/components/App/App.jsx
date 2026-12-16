@@ -131,14 +131,14 @@ function App() {
 
     const deleteSavedCollection = useCallback((id) => {
         setSavedCollections((prev) => prev.filter((item) => item.id !== id));
-    }, {});
+    }, []);
 
     const logout = useCallback(() => {
         Freesound.logout();
         setIsAuthenticated(false);
         setSearchResults([]);
         setErrorMessage('');
-    });
+    }, []);
 
     return (
         <>

@@ -17,18 +17,16 @@ function SearchBar(props) {
     );
 
     return (
-        <div className="SearchBar">
-            <form className="SearchBar" onSubmit={search}>
-                <input
-                    placeholder="Enter keywords"
-                    onChange={handleTermChange}
-                    value={term}
-                />
-                <button className="SearchButton" type="submit">
-                    SEARCH
-                </button>
-            </form>
-        </div>
+        <form className="SearchBar" onSubmit={search}>
+            <input
+                placeholder="Enter keywords"
+                onChange={handleTermChange}
+                value={term}
+            />
+            <button className="SearchButton" type="submit">
+                SEARCH
+            </button>
+        </form>
     );
 }
 
