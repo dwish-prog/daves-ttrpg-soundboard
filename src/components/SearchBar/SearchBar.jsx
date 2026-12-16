@@ -8,16 +8,26 @@ function SearchBar(props) {
         setTerm(event.target.value);
     }, []);
 
-    const search = useCallback(() => {
-        props.onSearch(term);
-    }, [props.onSearch, term]);
+    const search = useCallback(
+        (event) => {
+            event.preventDefault();
+            props.onSearch(term);
+        },
+        [props.onSearch, term],
+    );
 
     return (
         <div className="SearchBar">
-            <input placeholder="Enter keywords" onChange={handleTermChange} />
-            <button className="SearchButton" onClick={search}>
-                SEARCH
-            </button>
+            <form className="SearchBar" onSubmit={search}>
+                <input
+                    placeholder="Enter keywords"
+                    onChange={handleTermChange}
+                    value={term}
+                />
+                <button className="SearchButton" type="submit">
+                    SEARCH
+                </button>
+            </form>
         </div>
     );
 }

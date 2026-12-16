@@ -1,17 +1,31 @@
 .Track {
     display: flex;
     align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
     color: #adada9;
     border-bottom: 1px solid #adada9;
 }
 
+.Track-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.Track.link:hover,
+.Track-link:focus-visible {
+    text-decoration: underline;
+    color: #fff;
+}
+
 .Track-action {
+    flex-shrink: 0;
     cursor: pointer;
     padding: 0.5rem;
     font-size: 1.05rem;
     transition: color 0.25s;
     border: 0px;
-    background-color: rgba(0, 0, 0, 0);
+    background-color: transparent;
     color: #fff;
 }
 
@@ -20,19 +34,29 @@
 }
 
 .Track-information {
-    flex-grow: 1;
+    flex: 1 1 auto;
+    min-width: 0;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    height: 72px;
+    gap: 0.25rem;
 }
 
 .Track-information h3 {
-    margin-bottom: 0.22rem;
+    margin: 0;
+    overflow-wrap: anywhere;
 }
 
 .Track-information p {
+    martin: 0;
     font-size: 0.83rem;
     font-weight: 300;
     color: #adada9;
+}
+
+.Track audio {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: 36px;
+    margin-top: 0.25rem;
 }

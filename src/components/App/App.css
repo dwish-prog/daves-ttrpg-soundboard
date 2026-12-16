@@ -53,17 +53,117 @@ header a:hover {
     background-color: #3f3d3dbb;
     width: 100%;
     padding: 2rem;
+    padding-top: 0;
 }
 
 .Results {
     margin: 5rem;
+    margin-top: 0rem;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-around;
     background-color: #3f3d3dbb;
     width: 100%;
     padding: 2rem;
 }
+
+.StatusMessage {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #d4d4cf;
+    text-align: center;
+}
+
+.SavedCollections {
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    border-radius: 16px;
+    width: 40%;
+    background-color: #2b0404;
+    border: 1px solid #4a1515;
+    color: #adada9;
+}
+
+.SavedCollections h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    color: #d4d4cf;
+}
+
+.SavedCollections-empty {
+    margin: 0;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.SavedCollections-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.SavedCollection-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.25);
+    border-bottom: 1px solid rgba(173, 173, 169, 0.2);
+}
+
+.SavedCollection-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.SavedCollection-name {
+    font-weight: 600;
+    color: #fff;
+    overflow-wrap: anywhere;
+}
+
+.SavedCollection-count {
+    font-size: 0.8rem;
+    color: #adada9;
+}
+
+.SavedCollection-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.SavedCollection-load,
+.SavedCollection-delete {
+    cursor: pointer;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid #adada9;
+    background-color: transparent;
+    color: #fff;
+    font-size: 0.8rem;
+    transition:
+        background-color 0.2s,
+        border-color 0.2s;
+}
+
+.SavedCollection-load:hover {
+    background-color: #6c41ec;
+    border-color: #6c41ec;
+}
+
+.SavedCollection-delete:hover {
+    background-color: #7a1c1c;
+    border-color: #a83232;
+}
+
 @media only screen and (max-width: 1020px) {
     .App-playlist {
         align-items: center;

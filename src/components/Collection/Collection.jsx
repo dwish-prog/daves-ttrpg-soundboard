@@ -12,13 +12,13 @@ function Collection(props) {
 
     return (
         <div className="Collection">
-            <input onChange={handleNameChange} defaultValue={'New Collection'} />
+            <input onChange={handleNameChange} value={props.collectionName} />
             <TrackList
                 tracks={props.collectionTracks}
                 isRemoval={true}
                 onRemove={props.onRemove}
             />
-            <button className="Collection.save" onClick={props.onSave}>
+            <button className="Collection-save" onClick={props.onSave}>
                 Bookmark Sounds
             </button>
         </div>
